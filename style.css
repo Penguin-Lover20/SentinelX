@@ -1,0 +1,13 @@
+.feed-box {
+    max-height: 400px;
+    overflow-y: auto;
+}
+
+.threat-card {
+    cursor: pointer;
+    transition: 0.3s;
+}
+
+.threat-card:hover {
+    transform: scale(1.02);
+}
